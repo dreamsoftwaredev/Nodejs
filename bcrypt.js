@@ -1,7 +1,7 @@
 const bcrypt = require("bcryptjs");
 let userDeatils = {
   userName: "Srikant",
-  password: "mypassword123",
+  password: "mypassword1123",
   email: "srikant@gmail.com",
 };
 
